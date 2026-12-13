@@ -1,4 +1,4 @@
-## Student Tech Habits and Career Preferences (R Mini-Project)
+# Student Tech Habits and Career Preferences (R Mini-Project)
 
 Applied Computing using R, 2026/2027, Faculty of Commerce, Benha University (BIS Program).
 Instructor: Dr. Noha Nabawy.
@@ -14,8 +14,7 @@ whether preferred career track is associated with internship completion.
 - Internship completion: Data Science 55.9%, AI & ML 40.7%, Cybersecurity 35.0%, Software Engineering 27.8%.
 - Chi-square test: χ²(3, N = 99) = 4.58, p = .205, Cramér's V = .22. **Not statistically significant.**
 
-<img width="800" height="480" alt="image" src="https://github.com/user-attachments/assets/f707101e-171e-4987-a280-05024a8bdd81" />
-
+![Internship completion by track](figures/04_track_by_internship.png)
 
 ## Run it
 1. Download or clone this repository.
